@@ -1,0 +1,22 @@
+{
+  "title": "Full AES-128, AES-192 & AES-256 Decryption (InvCipher) Boolean Circuits (0 NOT): 5,600 ANDs, 26,776 Gates, AD 60, GD 296",
+  "upload_type": "software",
+  "description": "<p>Twenty-four verified FIPS PUB 197 full-decryption (InvCipher with forward key expansion) Boolean circuits strictly over {AND, XOR, XNOR} (zero NOT gates, zero dead gates) for AES-128, AES-192, and AES-256, compiled from NIST usnistgov/Circuits Oct-2026 S-boxes, InvSboxes, and InvMixColumns with deferred-polarity RCON folding and a full prefix-balanced key schedule (saving -20/-32/-26 GD). Advances every headline metric of NIST Sep-2026 aes-decipher/: down to 5,600/6,272/7,728 ANDs, 26,776/30,464/37,036 gates, AD 60/60/81 (vs NIST 70/72/95), and GD 296/304/403 (vs NIST 356/378/484). Per-circuit trade-offs are documented in README.md; no claim of proven global lower-bound optimality is made.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "AES-128",
+    "AES-192",
+    "AES-256",
+    "InvCipher",
+    "FIPS 197",
+    "Boolean circuit",
+    "AND-depth",
+    "MPC"
+  ],
+  "version": "1.0.0"
+}

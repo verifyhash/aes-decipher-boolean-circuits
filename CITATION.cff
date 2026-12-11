@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these AES decryption Boolean circuits, please cite this release."
+title: "Full AES-128, AES-192 & AES-256 Decryption (InvCipher) Boolean Circuits (0 NOT): 5,600 ANDs, 26,776 Gates, AD 60, GD 296"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/aes-decipher-boolean-circuits"
